@@ -1,0 +1,79 @@
+{
+ "charts": [
+  {
+   "chart_name": "Outgoing Bills (Sales Invoice)",
+   "label": "Outgoing Bills (Sales Invoice)"
+  },
+  {
+   "chart_name": "Profit and Loss",
+   "label": "Profit and Loss"
+  },
+  {
+   "chart_name": "Item-wise Annual Sales",
+   "label": "Item-wise Annual Sales"
+  },
+  {
+   "chart_name": "Asset Value Analytics",
+   "label": "Asset Value Analytics"
+  },
+  {
+   "chart_name": "Top Customers",
+   "label": "Top Customers"
+  },
+  {
+   "chart_name": "Profit and Loss",
+   "label": "Profit and Loss"
+  },
+  {
+   "chart_name": "Accounts Payable Ageing",
+   "label": "Accounts Payable Ageing"
+  },
+  {
+   "chart_name": "Incoming Bills (Purchase Invoice)",
+   "label": "Incoming Bills (Purchase Invoice)"
+  },
+  {
+   "chart_name": "Item Shortage Summary",
+   "label": "Item Shortage Summary"
+  },
+  {
+   "chart_name": "Top Suppliers",
+   "label": "Top Suppliers"
+  },
+  {
+   "chart_name": "Category-wise Asset Value",
+   "label": "Category-wise Asset Value"
+  }
+ ],
+ "content": "[{\"id\":\"hZnBOMXiXd\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Profit and Loss\",\"col\":12}},{\"id\":\"2ybC-L0WjW\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Balance Sheet\",\"col\":6}},{\"id\":\"U9_WtuYLXd\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Cash Flow\",\"col\":6}},{\"id\":\"l0AK1tJ_lz\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Outgoing Bills (Sales Invoice)\",\"col\":12}},{\"id\":\"UEAdctP2dt\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Incoming Bills (Purchase Invoice)\",\"col\":12}},{\"id\":\"ZSefTuAkY4\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Item-wise Annual Sales\",\"col\":6}},{\"id\":\"eLJPZ-e_dI\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Item Shortage Summary\",\"col\":6}},{\"id\":\"QYB2O1aocv\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Asset Value Analytics\",\"col\":6}},{\"id\":\"rL7DNirXMQ\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Category-wise Asset Value\",\"col\":6}},{\"id\":\"Vxp2YrqjTh\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Top Customers\",\"col\":12}},{\"id\":\"OnwQfGkNUv\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Top Suppliers\",\"col\":12}}]",
+ "creation": "2025-02-16 21:08:52.073061",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "fal fa-folder",
+ "idx": 1,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Financial Management.",
+ "links": [],
+ "modified": "2026-01-04 18:00:28.546002",
+ "modified_by": "Administrator",
+ "module": "LSC Accounting",
+ "name": "Financial Management.",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "sequence_id": 35.0,
+ "shortcuts": [],
+ "title": "Financial Management."
+}
