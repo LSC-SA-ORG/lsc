@@ -10,7 +10,7 @@
   }
  ],
  "content": "[{\"id\":\"QBo2EM8taA\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"My Open Tasks\",\"col\":6}},{\"id\":\"XD8WCWwk6G\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Calendar\",\"col\":6}},{\"id\":\"LAKRmpYMRA\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"RzQGNIlEMY\",\"type\":\"chart\",\"data\":{\"chart_name\":\"New Customers\",\"col\":6}},{\"id\":\"B1SS1pNO_-\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Leads\",\"col\":6}},{\"id\":\"BwYjI-pwUW\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"JCkm4m7lp3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"All Customers\",\"col\":3}},{\"id\":\"iCy_J0x8DN\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"All Subscriptions\",\"col\":3}},{\"id\":\"CJbxHs9yA7\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Active Subscriptions\",\"col\":3}},{\"id\":\"_DoW6xRv3F\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"InActive Supscriptions\",\"col\":3}},{\"id\":\"F3fmtNAUou\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Leads\",\"col\":3}},{\"id\":\"iJh4lTTyfO\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"All Accounts\",\"col\":3}},{\"id\":\"tEcoVMMwFm\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Plan Campaigns\",\"col\":3}},{\"id\":\"f5za2d-kgC\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Issues\",\"col\":3}},{\"id\":\"kY2Oe1fIQo\",\"type\":\"paragraph\",\"data\":{\"text\":\"Shortcuts\",\"col\":12}},{\"id\":\"wdROEmB_XG\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CRM Dashboard\",\"col\":3}},{\"id\":\"YX2vnWq3Fl\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Opportunity List\",\"col\":3}},{\"id\":\"cNccMRdV4U\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Data Import\",\"col\":3}},{\"id\":\"PTTm9R8QXB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Communication\",\"col\":3}},{\"id\":\"H6td8BU5rW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Appointment\",\"col\":3}},{\"id\":\"7ZYjhbyb8D\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Prospect\",\"col\":3}}]",
- "creation": "2020-01-23 14:48:30.183272",
+ "creation": "2026-01-20 20:33:42.242347",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -18,6 +18,7 @@
  "hide_custom": 0,
  "icon": "fal fa-chart-pie",
  "idx": 0,
+ "indicator_color": "green",
  "is_hidden": 0,
  "label": "CRM",
  "links": [
@@ -148,10 +149,10 @@
    "type": "Link"
   }
  ],
- "modified": "2026-01-18 12:03:26.939014",
+ "modified": "2026-01-20 20:33:42.242347",
  "modified_by": "Administrator",
  "module": "Lsc CRM",
- "name": "CRM",
+ "name": "CRM.",
  "number_cards": [
   {
    "label": "All Customers",
@@ -223,8 +224,8 @@
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "Data Import",
-   "link_to": "Data Import",
+   "label": "Contact",
+   "link_to": "Contact",
    "stats_filter": "[]",
    "type": "DocType"
   },
@@ -259,5 +260,5 @@
    "type": "DocType"
   }
  ],
- "title": "CRM"
+ "title": "CRM."
 }
