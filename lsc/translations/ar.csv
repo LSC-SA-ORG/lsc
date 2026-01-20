@@ -1,3 +1,4 @@
+source,translation
 ITEMS,الأصناف
 Item,الصنف
 Financial Management.,الإدارة المالية
@@ -24,7 +25,6 @@ Buying Setting,إعدادات المشتريات
 Asset Reports,تقارير الأصول
 Selling Setting,إعدادات المبيعات
 Selling Reports,تقارير المبيعات
-
 Item,الصنف
 Buying Report,تقارير المشتريات
 Accounts Payable Reports,تقارير الحسابات الدائنة
@@ -45,7 +45,6 @@ Loan Product,Loan Type
 Loan Product,نوع السلفة
 Loan Type,نوع السلفة
 Loan Classification,تصنيف القروض
-
 or for Department: {0},أو للإدارة: {0}
 "From Date"" can not be greater than or equal to ""To Date","لا يمكن أن يكون ""من التاريخ"" أكبر من ""حتى تاريخ"" أو مساويًا له"
 % Finished Item Quantity,٪ كمية المنتج النهائي
