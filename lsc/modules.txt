@@ -1,3 +1,4 @@
 Lsc
 LSC Accounting
 Lsc CRM
+LSC HR
