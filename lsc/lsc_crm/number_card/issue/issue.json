@@ -1,7 +1,7 @@
 {
  "aggregate_function_based_on": "",
- "background_color": "#bed6ed",
- "color": "#325e87",
+ "background_color": "#ECAD4B",
+ "color": "#ed6f26",
  "creation": "2025-09-09 11:26:34.873999",
  "currency": "SAR",
  "docstatus": 0,
@@ -14,7 +14,7 @@
  "is_public": 0,
  "is_standard": 1,
  "label": "Issue ",
- "modified": "2026-03-11 10:14:27.799824",
+ "modified": "2026-06-23 08:40:04.528047",
  "modified_by": "omar@lsc-sa.net",
  "module": "Lsc CRM",
  "name": "Issue",
